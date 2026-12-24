@@ -1,0 +1,28 @@
+sku,description,length_cm,width_cm,height_cm,weight_kg,qty,rotation,fragile,max_stack_load_kg,stop
+OH-SOFA3-S1,3-seat sofa,215,95,85,68,9,yaw,False,120,1
+OH-SOFA2-S1,2-seat sofa,165,92,85,52,3,yaw,False,120,1
+OH-WARD2-S1,Wardrobe 2-door (flat),205,62,22,74,5,any,False,350,1
+OH-BED160-S1,Bed frame 160 (flat),210,45,25,61,3,any,False,300,1
+OH-MATT160-S1,Mattress 160 rolled,165,42,42,32,12,any,False,60,1
+OH-SIDEB-S1,Sideboard,162,48,82,66,10,yaw,False,150,1
+OH-DESK-S1,Writing desk (flat),132,70,14,33,12,any,False,250,1
+OH-NTAB-S1,Night table,52,42,58,14,5,yaw,False,70,1
+OH-GLCAB-S1,Glass display cabinet,92,45,186,57,2,none,True,0,1
+OH-SOFA2-S2,2-seat sofa,165,92,85,52,6,yaw,False,120,2
+OH-BED160-S2,Bed frame 160 (flat),210,45,25,61,4,any,False,300,2
+OH-MATT160-S2,Mattress 160 rolled,165,42,42,32,9,any,False,60,2
+OH-SIDEB-S2,Sideboard,162,48,82,66,11,yaw,False,150,2
+OH-COFT-S2,Coffee table,122,68,45,27,2,yaw,False,100,2
+OH-BOOK5-S2,Bookcase 5-shelf (flat),190,40,16,39,7,any,False,250,2
+OH-NTAB-S2,Night table,52,42,58,14,6,yaw,False,70,2
+OH-LAMP-S2,Ceramic floor lamp,48,48,165,9,4,none,True,0,2
+OH-STOOL-S2,Bar stools x2,50,45,80,12,6,any,False,60,2
+OH-SOFA2-S3,2-seat sofa,165,92,85,52,5,yaw,False,120,3
+OH-ARMCH-S3,Armchair,92,88,86,31,7,yaw,False,80,3
+OH-DCHR2-S3,Dining chairs x2,62,55,98,21,12,yaw,False,90,3
+OH-WARD2-S3,Wardrobe 2-door (flat),205,62,22,74,10,any,False,350,3
+OH-BED160-S3,Bed frame 160 (flat),210,45,25,61,8,any,False,300,3
+OH-MATT160-S3,Mattress 160 rolled,165,42,42,32,8,any,False,60,3
+OH-BOOK5-S3,Bookcase 5-shelf (flat),190,40,16,39,6,any,False,250,3
+OH-RUG-S3,Rug roll 200x300,205,32,32,21,6,any,False,80,3
+OH-STOOL-S3,Bar stools x2,50,45,80,12,11,any,False,60,3
